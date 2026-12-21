@@ -1,4 +1,4 @@
-<img width="100%" src="assets/header.svg" alt="Arshil Anwar: Product Thinking, Technical Execution"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020A06,35:064E3B,70:047857,100:39FF88&height=240&section=header&text=ARSHIL%20ANWAR&fontSize=56&fontColor=ECFDF5&animation=twinkling&fontAlignY=35&desc=Product%20Thinking%20%2F%2F%20Technical%20Execution&descSize=19&descAlignY=56" alt="Arshil Anwar"/>
 
 <div align="center">
 
@@ -14,7 +14,7 @@
 
 </div>
 
-<img width="100%" src="assets/h-about-me.svg" alt="About Me"/>
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+About+Me" alt="About Me"/>
 
 I am a third-year **Bachelor of Computer Applications (BCA)** student at United Institute of Management (FUGS), Prayagraj, with hands-on experience in product discovery, user research, requirements analysis, and AI-enabled product development.
 
@@ -31,9 +31,15 @@ With a background in full-stack development, I enjoy translating user needs into
 + DIRECTION  Product Management, AI Product Management, Technical Product Development
 ```
 
-<img width="100%" src="assets/stats.svg" alt="7+ hackathons, 6 featured projects, 2 Smart India Hackathon editions"/>
+<div align="center">
 
-<img width="100%" src="assets/h-core-competencies.svg" alt="Core Competencies"/>
+<img src="https://img.shields.io/badge/HACKATHONS-7%2B-39FF88?style=for-the-badge&labelColor=020A06" alt="HACKATHONS"/>
+<img src="https://img.shields.io/badge/FEATURED_PROJECTS-6-39FF88?style=for-the-badge&labelColor=020A06" alt="FEATURED PROJECTS"/>
+<img src="https://img.shields.io/badge/SIH_EDITIONS-2-39FF88?style=for-the-badge&labelColor=020A06" alt="SIH EDITIONS"/>
+
+</div>
+
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Core+Competencies" alt="Core Competencies"/>
 
 ### ▸ Product Management
 
@@ -64,7 +70,7 @@ With a background in full-stack development, I enjoy translating user needs into
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-047857?style=flat-square&labelColor=020A06)
 ![SQL](https://img.shields.io/badge/SQL-064E3B?style=flat-square&labelColor=020A06)
 
-<img width="100%" src="assets/h-technical-stack.svg" alt="Technical Stack"/>
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Technical+Stack" alt="Technical Stack"/>
 
 <table>
 <tr>
@@ -116,7 +122,7 @@ Git · GitHub · Vercel · Supabase
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-047857?style=flat-square&labelColor=020A06)
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-064E3B?style=flat-square&labelColor=020A06)
 
-<img width="100%" src="assets/h-featured-projects.svg" alt="Featured Projects"/>
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Featured+Projects" alt="Featured Projects"/>
 
 <table>
 <tr>
@@ -236,9 +242,16 @@ A personal finance management product focused on simplifying financial planning 
 </tr>
 </table>
 
-<img width="100%" src="assets/h-my-product-development-approach.svg" alt="My Product Development Approach"/>
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+My+Product+Development+Approach" alt="My Product Development Approach"/>
 
-<img width="100%" src="assets/pipeline.svg" alt="Discover, Define, Prioritize, Build, Validate, Iterate, with a feedback loop"/>
+```mermaid
+flowchart LR
+    A(["Discover"]) ==> B(["Define"]) ==> C(["Prioritize"]) ==> D(["Build"]) ==> E(["Validate"]) ==> F(["Iterate"])
+    F -. Feedback .-> A
+    classDef neon fill:#020A06,stroke:#39FF88,color:#ECFDF5,stroke-width:3px;
+    class A,B,C,D,E,F neon;
+    linkStyle default stroke:#10B981,stroke-width:2px;
+```
 
 <div align="center">
 
@@ -246,7 +259,7 @@ A personal finance management product focused on simplifying financial planning 
 
 </div>
 
-<img width="100%" src="assets/h-experience.svg" alt="Experience"/>
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Experience" alt="Experience"/>
 
 ### ▸ Soft Skills Mentorship Intern
 
@@ -257,14 +270,14 @@ A personal finance management product focused on simplifying financial planning 
 - Supported session organization, coordination, and progress tracking.
 - Developed practical communication, teamwork, and organizational skills.
 
-<img width="100%" src="assets/h-hackathons-achievements.svg" alt="Hackathons &amp; Achievements"/>
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Hackathons+%26+Achievements" alt="Hackathons &amp; Achievements"/>
 
 - Participated in **7+ hackathons**, including IIT Dhanbad and Hackbriven.
 - Competed in **two Smart India Hackathons**.
 - Contributed to problem research, user requirements, and solution design.
 - Collaborated on rapid prototyping, technical development, and solution pitching.
 
-<img width="100%" src="assets/h-certifications.svg" alt="Certifications"/>
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Certifications" alt="Certifications"/>
 
 <div align="center">
 
@@ -303,7 +316,7 @@ A personal finance management product focused on simplifying financial planning 
 
 </details>
 
-<img width="100%" src="assets/h-github-activity.svg" alt="GitHub Activity"/>
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+GitHub+Activity" alt="GitHub Activity"/>
 
 <div align="center">
 
@@ -328,7 +341,7 @@ A personal finance management product focused on simplifying financial planning 
 
 </details>
 
-<img width="100%" src="assets/h-let-s-connect.svg" alt="Let's Connect"/>
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Let%27s+Connect" alt="Let's Connect"/>
 
 > [!TIP]
 > Seeking opportunities in **Product Management, AI Product Management, Technical Product Management, and Product Development**.
@@ -347,4 +360,4 @@ Open to meaningful collaborations, innovative ideas, and continuous learning.
 
 </div>
 
-<img width="100%" src="assets/footer.svg" alt="End of transmission"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020A06,35:064E3B,70:047857,100:39FF88&height=140&section=footer&text=END%20OF%20TRANSMISSION&fontSize=22&fontColor=ECFDF5&animation=blinking&fontAlignY=70" alt="End of transmission"/>
