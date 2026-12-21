@@ -1,944 +1,453 @@
-<!-- ================================================== -->
-<!--          ARSHIL ANWAR | GITHUB PROFILE             -->
-<!-- ================================================== -->
+
+<!-- ═══════════════════ HEADER ═══════════════════ -->
 
 <div align="center">
 
-<!-- ANIMATED HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:04130C,35:064E3B,70:047857,100:10B981&height=230&section=header&text=ARSHIL%20ANWAR&fontSize=48&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=Product%20Thinking%20%E2%80%A2%20Technical%20Execution&descSize=18&descAlignY=55" alt="Arshil Anwar"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,30:0F172A,65:075985,100:0891B2&text=Arshil%20Anwar&fontSize=65&fontColor=F8FAFC&animation=fadeIn&fontAlignY=37&desc=Full-Stack%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Creative%20Developer&descSize=17&descAlignY=58" alt="Arshil Anwar"/>
-
-<!-- ANIMATED TYPING -->
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1800&color=38BDF8&center=true&vCenter=true&width=750&height=55&lines=Full-Stack+Developer;Artist+Who+Codes;Building+AI-Powered+Applications;Creating+Immersive+Web+Experiences;Turning+Ideas+into+Real+Products" alt="Animated developer introduction"/>
+<a href="https://github.com/ARSHIL20">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=750&height=55&lines=Connecting+Strategy+with+Technology;From+User+Needs+to+Meaningful+Products;Exploring+AI-Powered+Solutions;Think+Strategically.+Build+Purposefully." alt="Animated introduction"/>
+</a>
 
 <br/>
-
-<!-- ANIMATED VISUALS -->
-
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30a/512.gif" width="45" alt="Ocean"/>
-&nbsp;&nbsp;
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="45" alt="Development"/>
-&nbsp;&nbsp;
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a8/512.gif" width="45" alt="Art"/>
-&nbsp;&nbsp;
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="45" alt="AI"/>
-
-<br/><br/>
-
-<!-- SOCIAL LINKS -->
-
-<a href="https://arshil-anwar-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore_My_Work-0369A1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
 
 <a href="https://www.linkedin.com/in/arshil-anwar-16baa3309/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-064E3B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-
+<a href="https://arshil-anwar-portfolio.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-047857?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
 <a href="mailto:arshilanwar8799@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-065F46?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/STATUS-Open_to_Opportunities-059669?style=flat-square" alt="Availability"/>
-<img src="https://img.shields.io/badge/LOCATION-Prayagraj,_India-334155?style=flat-square" alt="Location"/>
-<img src="https://img.shields.io/badge/EDUCATION-BCA_2027-0369A1?style=flat-square" alt="Education"/>
-
-<br/><br/>
-
-<i>Design with intent. Build with purpose.</i>
+<img src="https://komarev.com/ghpvc/?username=ARSHIL20&label=Profile%20Views&color=047857&style=flat-square" alt="Profile views"/>
 
 </div>
 
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:38BDF8,100:020617&height=3" alt=""/>
+---
 
-<!-- ================================================== -->
-<!-- ABOUT ME -->
-<!-- ================================================== -->
+<!-- ═══════════════════ ABOUT ═══════════════════ -->
 
-## 01 — About Me
+## About Me
 
-<img align="right" width="170" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9d1_200d_1f4bb/512.gif" alt="Developer animation"/>
+I am a third-year **Bachelor of Computer Applications (BCA)** student at United Institute of Management (FUGS), Prayagraj, with hands-on experience in product discovery, user research, requirements analysis, and AI-enabled product development.
 
-I'm **Arshil Anwar**, a Full-Stack Developer and third-year Bachelor of Computer Applications student at United Institute of Management, Prayagraj.
+My interests lie at the intersection of **Product Management, Artificial Intelligence, and Technology**.
 
-I enjoy transforming real-world problems into functional digital products by combining modern development, artificial intelligence, creative design and product thinking.
+With a background in full-stack development, I enjoy translating user needs into practical solutions, from problem discovery and requirements definition to MVP development.
 
-My journey began with art, and that creativity continues to influence how I approach development — from designing intuitive interfaces to building meaningful applications.
-
-- Building full-stack web and AI-powered applications.
-- Exploring Generative AI and AI agent security.
-- Creating interactive and motion-driven web experiences.
-- Participated in 7+ hackathons, including two Smart India Hackathons.
-- Interested in product development and creative engineering.
-- Open to internships, collaborations and real-world projects.
-
-<br clear="right"/>
-
-<details>
-<summary><b>Explore my developer profile</b></summary>
-
-<br/>
-
-```typescript
-const arshil = {
-  name: "Arshil Anwar",
-
-  role: "Full-Stack Developer",
-
-  location: "Prayagraj, Uttar Pradesh, India",
-
-  education: {
-    degree: "Bachelor of Computer Applications",
-    institution: "United Institute of Management",
-    graduation: 2027
-  },
-
-  interests: [
-    "Full-Stack Development",
-    "Artificial Intelligence",
-    "Product Development",
-    "Creative Web Engineering"
-  ],
-
-  currentlyBuilding: "Amicure Pharma",
-
-  currentlyLearning: [
-    "Generative AI",
-    "AI Agent Security",
-    "Advanced Web Development"
-  ],
-
-  achievements: {
-    hackathons: "7+",
-    smartIndiaHackathons: 2,
-    projects: "8+",
-    certifications: "9+"
-  },
-
-  openTo: [
-    "Internships",
-    "Collaborations",
-    "Real-World Projects",
-    "Hackathons"
-  ],
-
-  philosophy: "Design with intent. Build with purpose."
-};
-```
-
-</details>
-
-<!-- ================================================== -->
-<!-- JOURNEY IN NUMBERS -->
-<!-- ================================================== -->
-
-## 02 — Journey in Numbers
-
-<table align="center">
-<tr>
-
-<td width="25%" align="center">
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="45" alt="Hackathons"/>
-<h1>7+</h1>
-<b>Hackathons</b>
-</td>
-
-<td width="25%" align="center">
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="45" alt="Smart India Hackathon"/>
-<h1>2×</h1>
-<b>Smart India Hackathon</b>
-</td>
-
-<td width="25%" align="center">
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="45" alt="Projects"/>
-<h1>8+</h1>
-<b>Projects</b>
-</td>
-
-<td width="25%" align="center">
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="45" alt="Certifications"/>
-<h1>9+</h1>
-<b>Certifications</b>
-</td>
-
-</tr>
-</table>
-
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:38BDF8,100:020617&height=3" alt=""/>
-
-<!-- ================================================== -->
-<!-- FEATURED PORTFOLIO -->
-<!-- ================================================== -->
-
-## 03 — Featured Experience
+- **Product Focus:** Discovery, strategy, research, prioritization, and MVP development.
+- **AI Focus:** Generative AI, RAG, and AI-powered product solutions.
+- **Technical Focus:** Full-stack development and software engineering.
+- **Education:** Bachelor of Computer Applications — 2027.
+- **Career Direction:** Product Management, AI Product Management, and Technical Product Development.
 
 <div align="center">
 
-<a href="https://arshil-anwar-portfolio.vercel.app/">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=170&color=0:020617,50:075985,100:0891B2&text=Beyond%20the%20Ordinary&fontSize=36&fontColor=F8FAFC&animation=fadeIn&fontAlignY=40&desc=Creative%20Engineering%20%C2%B7%20Interactive%203D%20%C2%B7%20Motion&descAlignY=70&descSize=17" alt="Interactive portfolio"/>
-</a>
-
-<br/><br/>
-
-<a href="https://arshil-anwar-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Explore_Live_Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live portfolio"/>
-</a>
-
-<a href="https://github.com/ARSHIL20/arshil-anwar-portfolio">
-<img src="https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/>
-</a>
+| HACKATHONS | FEATURED PROJECTS | SMART INDIA HACKATHON |
+| :---: | :---: | :---: |
+| **7+** | **6** | **2 Editions** |
 
 </div>
 
-### Arshil Anwar — Interactive Developer Portfolio
+---
 
-An immersive, responsive developer portfolio combining cinematic sky and ocean-inspired visuals, interactive 3D environments, fluid typography and modern frontend engineering.
+<!-- ═══════════════════ CORE SKILLS ═══════════════════ -->
 
-Designed to present my projects, technical skills, achievements and professional journey through an intuitive and visually engaging experience.
+## Core Competencies
+
+### Product Management
+
+![Product Discovery](https://img.shields.io/badge/Product_Discovery-064E3B?style=flat-square)
+![User Research](https://img.shields.io/badge/User_Research-064E3B?style=flat-square)
+![Market Analysis](https://img.shields.io/badge/Market_Analysis-064E3B?style=flat-square)
+![Competitive Analysis](https://img.shields.io/badge/Competitive_Analysis-064E3B?style=flat-square)
+![Product Roadmapping](https://img.shields.io/badge/Product_Roadmapping-065F46?style=flat-square)
+![Feature Prioritization](https://img.shields.io/badge/Feature_Prioritization-065F46?style=flat-square)
+![PRDs](https://img.shields.io/badge/PRDs-065F46?style=flat-square)
+![User Stories](https://img.shields.io/badge/User_Stories-065F46?style=flat-square)
+![MVP Development](https://img.shields.io/badge/MVP_Development-047857?style=flat-square)
+![Agile](https://img.shields.io/badge/Agile-047857?style=flat-square)
+![Scrum](https://img.shields.io/badge/Scrum-047857?style=flat-square)
+
+### AI Product Management
+
+![AI Product Development](https://img.shields.io/badge/AI_Product_Development-064E3B?style=flat-square)
+![Generative AI](https://img.shields.io/badge/Generative_AI-065F46?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-047857?style=flat-square)
+![RAG](https://img.shields.io/badge/Retrieval_Augmented_Generation-059669?style=flat-square)
+
+### Analytical Skills
+
+![Product Metrics](https://img.shields.io/badge/Product_Metrics-064E3B?style=flat-square)
+![KPIs](https://img.shields.io/badge/KPIs-065F46?style=flat-square)
+![A/B Testing](https://img.shields.io/badge/A%2FB_Testing-047857?style=flat-square)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-166534?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-166534?style=flat-square)
+
+---
+
+<!-- ═══════════════════ TECHNICAL STACK ═══════════════════ -->
+
+## Technical Stack
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
 
-<h3>Visual Engineering</h3>
+### Frontend Development
 
-<ul>
-<li>Custom WebGL2 and GLSL shaders</li>
-<li>Fluid glass typography</li>
-<li>Dynamic cloud and sky effects</li>
-<li>Interactive Three.js environments</li>
-<li>React Three Fiber scenes</li>
-<li>Cinematic visual transitions</li>
-</ul>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="Frontend technologies"/>
+
+HTML · CSS · JavaScript · TypeScript · React.js
 
 </td>
-
 <td width="50%" valign="top">
 
-<h3>Frontend Engineering</h3>
+### Backend Development
 
-<ul>
-<li>Next.js 15 App Router</li>
-<li>React 19 and strict TypeScript</li>
-<li>GSAP and ScrollTrigger animations</li>
-<li>Motion-powered transitions</li>
-<li>Lenis smooth scrolling</li>
-<li>Responsive layouts</li>
-<li>Reduced-motion support</li>
-<li>React Hook Form and Zod validation</li>
-</ul>
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend technologies"/>
+
+Node.js · Express.js · REST APIs
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="Database technologies"/>
+
+MongoDB · MySQL
+
+</td>
+<td width="50%" valign="top">
+
+### Development Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vercel,supabase&theme=dark" alt="Development platforms"/>
+
+Git · GitHub · Vercel · Supabase
 
 </td>
 </tr>
 </table>
 
-### Portfolio Technology Stack
+### Tools
 
-<div align="center">
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,notion&theme=dark" alt="Product tools"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,sass,tailwind,threejs,vercel&theme=dark&perline=7" alt="Portfolio technology stack"/>
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-065F46?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-166534?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-<br/><br/>
+---
 
-<img src="https://img.shields.io/badge/Next.js_15-0D1117?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15"/>
-<img src="https://img.shields.io/badge/React_19-0D1117?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19"/>
-<img src="https://img.shields.io/badge/GSAP-0D1117?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP"/>
-<img src="https://img.shields.io/badge/WebGL2-0D1117?style=flat-square&logo=webgl&logoColor=white" alt="WebGL2"/>
-<img src="https://img.shields.io/badge/GLSL-0D1117?style=flat-square" alt="GLSL"/>
+<!-- ═══════════════════ PROJECTS ═══════════════════ -->
 
-<br/>
-
-<img src="https://img.shields.io/badge/Motion-0D1117?style=flat-square" alt="Motion"/>
-<img src="https://img.shields.io/badge/Lenis-0D1117?style=flat-square" alt="Lenis"/>
-<img src="https://img.shields.io/badge/React_Three_Fiber-0D1117?style=flat-square&logo=react&logoColor=61DAFB" alt="React Three Fiber"/>
-<img src="https://img.shields.io/badge/Radix_UI-0D1117?style=flat-square&logo=radixui&logoColor=white" alt="Radix UI"/>
-<img src="https://img.shields.io/badge/Zod-0D1117?style=flat-square&logo=zod&logoColor=white" alt="Zod"/>
-
-</div>
-
-<details>
-<summary><b>Explore Portfolio Architecture</b></summary>
-
-<br/>
-
-```mermaid
-flowchart TD
-
-    A["Next.js 15 App Router"]
-
-    A --> B["React 19 and TypeScript"]
-    A --> C["Visual Rendering"]
-    A --> D["Motion System"]
-    A --> E["UI and Forms"]
-
-    B --> F["SCSS and Tailwind CSS"]
-    C --> G["Three.js and React Three Fiber"]
-    C --> H["WebGL2 and GLSL"]
-
-    D --> I["GSAP and ScrollTrigger"]
-    D --> J["Motion and Lenis"]
-
-    E --> K["Radix UI"]
-    E --> L["React Hook Form and Zod"]
-
-    F --> M["Responsive Experience"]
-    G --> M
-    H --> M
-    I --> M
-    J --> M
-    K --> M
-    L --> M
-
-    M --> N["Vercel Deployment"]
-
-    classDef main fill:#075985,stroke:#38BDF8,color:#ffffff
-    classDef layer fill:#1E293B,stroke:#64748B,color:#ffffff
-    classDef result fill:#164E63,stroke:#22D3EE,color:#ffffff
-
-    class A main
-    class B,C,D,E,F,G,H,I,J,K,L layer
-    class M,N result
-```
-
-</details>
-
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:38BDF8,100:020617&height=3" alt=""/>
-
-<!-- ================================================== -->
-<!-- CURRENTLY BUILDING -->
-<!-- ================================================== -->
-
-## 04 — Currently Building
+## Featured Projects
 
 <table>
+
 <tr>
+<td width="50%" valign="top">
 
-<td width="25%" align="center" valign="middle">
+### Amicure Pharma
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f48a/512.gif" width="100" alt="Pharmacy"/>
+![Healthcare](https://img.shields.io/badge/Healthcare_Technology-065F46?style=flat-square)
 
-<br/><br/>
+A healthcare and pharmacy marketplace designed to connect customers with verified pharmacies.
 
-<img src="https://img.shields.io/badge/IN_DEVELOPMENT-059669?style=flat-square" alt="In development"/>
+**Key Contributions**
+- Customer ordering workflows
+- Prescription review
+- Scheduled delivery
+- Payment integration
 
-</td>
-
-<td width="75%" valign="top">
-
-<h2>Amicure Pharma</h2>
-
-An online pharmacy platform connecting customers with nearby verified pharmacies, focusing on convenient medicine ordering, prescription review and flexible delivery.
-
-<br/><br/>
-
-<b>Key Features</b>
-
-<ul>
-<li>Nearby verified pharmacies</li>
-<li>Prescription review workflow</li>
-<li>Two-hour and scheduled delivery</li>
-<li>Razorpay and cash-on-delivery payments</li>
-<li>Customer-focused ordering experience</li>
-</ul>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="HTML, CSS, JavaScript, TypeScript"/>
-
-<br/><br/>
+**Focus:** User journeys, requirements analysis, and product development.
 
 <a href="https://github.com/Avinash3132/Amicure-pharma">
-<img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/>
+<img src="https://img.shields.io/badge/View_Repository-064E3B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
-</tr>
-</table>
-
-<details>
-<summary><b>Explore the order workflow</b></summary>
-
-<br/>
-
-```mermaid
-flowchart LR
-
-    A["Customer"] --> B["Place Order"]
-    B --> C["Prescription Review"]
-    C --> D["Verified Pharmacy"]
-    D --> E["Payment"]
-    E --> F["Delivery"]
-
-    classDef node fill:#164E63,stroke:#22D3EE,color:#ffffff
-    class A,B,C,D,E,F node
-```
-
-</details>
-
-<!-- ================================================== -->
-<!-- SELECTED PROJECTS -->
-<!-- ================================================== -->
-
-## 05 — Selected Projects
-
-<table>
-<tr>
-
 <td width="50%" valign="top">
 
-<h2>BIS-Saathi</h2>
+### BIS-Saathi
 
-<img src="https://img.shields.io/badge/SMART_INDIA_HACKATHON-SIH26107-0369A1?style=flat-square" alt="SIH26107"/>
+![Artificial Intelligence](https://img.shields.io/badge/AI_Product-047857?style=flat-square)
+![SIH](https://img.shields.io/badge/Smart_India_Hackathon-065F46?style=flat-square)
 
-<br/><br/>
+A bilingual AI standards assistant developed for Smart India Hackathon, addressing the accessibility of **23,700+ Indian Standards**.
 
-An AI-powered RAG assistant for Bureau of Indian Standards information.
-
-<ul>
-<li>Standards-based answers with citations</li>
-<li>Bilingual voice interaction</li>
-<li>QR certificate verification</li>
-<li>Blockchain-backed integrity proof</li>
-</ul>
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,py,mongodb&theme=dark" alt="BIS-Saathi stack"/>
-
-<br/><br/>
+**Key Contributions**
+- User and problem research
+- Product requirements
+- RAG-based MVP
+- QR certificate verification
 
 <a href="https://bis-saathi-three.vercel.app">
-<img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Live demo"/>
+<img src="https://img.shields.io/badge/Live_Demo-059669?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-
 <a href="https://github.com/Avinash3132/BIS-Saathi">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code"/>
+<img src="https://img.shields.io/badge/Code-064E3B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
+</tr>
 
+<tr>
 <td width="50%" valign="top">
 
-<h2>LLM-Shield</h2>
+### LLMShield
 
-<img src="https://img.shields.io/badge/DOMAIN-AI_SECURITY-4338CA?style=flat-square" alt="AI Security"/>
+![AI Governance](https://img.shields.io/badge/AI_Governance-065F46?style=flat-square)
+![Security](https://img.shields.io/badge/AI_Security-047857?style=flat-square)
 
-<br/><br/>
+An AI agent governance MVP comparing baseline and governed agents to evaluate security and policy enforcement.
 
-An adversarial AI agent governance platform designed to reduce indirect prompt-injection attacks.
-
-<ul>
-<li>Dual-path execution</li>
-<li>Runtime authorization interceptor</li>
-<li>Policy enforcement and attack detection</li>
-<li>Six automated validation tests</li>
-</ul>
-
-<img src="https://skillicons.dev/icons?i=nextjs,fastapi,py&theme=dark" alt="LLM-Shield stack"/>
-
-<br/>
-
-<sub>Gemini API</sub>
-
-<br/><br/>
+**Key Contributions**
+- Security evaluation
+- Attack classifications
+- Policy matching
+- Blocked-token metrics and automated testing
 
 <a href="https://llm-shield-alpha.vercel.app">
-<img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Live demo"/>
+<img src="https://img.shields.io/badge/Live_Demo-059669?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-
 <a href="https://github.com/Avinash3132/LLM-Shield">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code"/>
+<img src="https://img.shields.io/badge/Code-064E3B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
-
-</tr>
-
-<tr>
-
 <td width="50%" valign="top">
 
-<h2>AccessPath</h2>
+### CampusConnect
 
-<img src="https://img.shields.io/badge/DOMAIN-ACCESSIBILITY-047857?style=flat-square" alt="Accessibility"/>
+![Android](https://img.shields.io/badge/Android-065F46?style=flat-square&logo=android&logoColor=white)
 
-<br/><br/>
+A privacy-first student collaboration platform designed to improve academic collaboration and campus engagement.
 
-An Android application for sharing accessibility information about public places.
-
-<ul>
-<li>Community accessibility reviews</li>
-<li>Multi-tag filtering</li>
-<li>AI-generated feedback summaries</li>
-<li>Navigation assistance</li>
-</ul>
-
-<img src="https://img.shields.io/badge/Jetpack_Compose-0D1117?style=flat-square&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose"/>
-<img src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase"/>
-
-<br/><br/>
-
-<a href="https://github.com/ARSHIL20/AccessPath">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h2>CampusConnect</h2>
-
-<img src="https://img.shields.io/badge/DOMAIN-EDUCATION-0369A1?style=flat-square" alt="Education"/>
-
-<br/><br/>
-
-A privacy-first Android student collaboration platform.
-
-<ul>
-<li>Study partner matching</li>
-<li>Multi-round campus events</li>
-<li>Secure academic file sharing</li>
-<li>Multiplayer academic quizzes</li>
-<li>PII-sanitized lost and found</li>
-</ul>
-
-<img src="https://img.shields.io/badge/Jetpack_Compose-0D1117?style=flat-square&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose"/>
-<img src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase"/>
-
-<br/><br/>
+**Key Features**
+- Study-partner matching
+- Campus events
+- Academic resource sharing
+- Privacy-focused student interactions
 
 <a href="https://github.com/ARSHIL20/CampusConnect">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code"/>
+<img src="https://img.shields.io/badge/View_Repository-064E3B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
-
 </tr>
 
 <tr>
-
 <td width="50%" valign="top">
 
-<h2>EverGreen</h2>
+### AccessPath
 
-<img src="https://img.shields.io/badge/DOMAIN-FINTECH-15803D?style=flat-square" alt="FinTech"/>
+![Accessibility](https://img.shields.io/badge/Accessibility-065F46?style=flat-square)
+![Android](https://img.shields.io/badge/Android-047857?style=flat-square)
 
-<br/><br/>
+An Android accessibility discovery application designed to help users make informed decisions about public places.
 
-A personal finance management platform for tracking expenses, savings goals and budgets.
+**Key Features**
+- Community reviews
+- Accessibility filters
+- AI-generated summaries
+- Navigation assistance
 
-<ul>
-<li>Expense tracking</li>
-<li>Budget management</li>
-<li>Financial dashboards</li>
-<li>Savings goals and alerts</li>
-</ul>
+<a href="https://github.com/ARSHIL20/AccessPath">
+<img src="https://img.shields.io/badge/View_Repository-064E3B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<img src="https://skillicons.dev/icons?i=react,ts,postgres&theme=dark" alt="EverGreen stack"/>
+</td>
+<td width="50%" valign="top">
 
-<br/><br/>
+### EverGreen
+
+![FinTech](https://img.shields.io/badge/FinTech-065F46?style=flat-square)
+
+A personal finance management product focused on simplifying financial planning and spending management.
+
+**Key Features**
+- Expense tracking
+- Budget management
+- Savings goals
+- Financial alerts
 
 <a href="https://github.com/ARSHIL20/Evergreen-website-">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code"/>
+<img src="https://img.shields.io/badge/View_Repository-064E3B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
-
-<td width="50%" valign="top">
-
-<h2>Chaos Click</h2>
-
-<img src="https://img.shields.io/badge/DOMAIN-CREATIVE_WEB-6D28D9?style=flat-square" alt="Creative web"/>
-
-<br/><br/>
-
-St. Margaret's Memorial Hospital — an interactive browser game featuring progressive visual and audio experiences.
-
-<ul>
-<li>Ten progressive levels</li>
-<li>Click-driven state engine</li>
-<li>Procedural audio generation</li>
-<li>Responsive and accessible interface</li>
-</ul>
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Chaos Click stack"/>
-
-<br/>
-
-<sub>Web Audio API</sub>
-
-<br/><br/>
-
-<a href="https://github.com/ARSHIL20/St.-Margaret-s-Memorial-Hospital-Website">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code"/>
-</a>
-
-</td>
-
 </tr>
+
 </table>
 
-<div align="center">
+---
 
-<a href="https://github.com/ARSHIL20?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Repositories-0369A1?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/>
-</a>
+<!-- ═══════════════════ PRODUCT MINDSET ═══════════════════ -->
 
-</div>
-
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:38BDF8,100:020617&height=3" alt=""/>
-
-<!-- ================================================== -->
-<!-- TECHNICAL SKILLS -->
-<!-- EXACTLY MATCHES THE LATEST SINGLE-PAGE RESUME -->
-<!-- ================================================== -->
-
-## 06 — Technical Skills
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&width=650&height=45&lines=From+Frontend+to+Backend.;From+Ideas+to+Experiences.;From+Development+to+Deployment." alt="Technical skills animation"/>
-
-</div>
-
-<table>
-<tr>
-
-<td width="25%" valign="middle">
-
-<b>Languages</b>
-
-</td>
-
-<td width="75%" valign="middle">
-
-<img src="https://skillicons.dev/icons?i=ts,js,py,html,css&theme=dark" alt="TypeScript, JavaScript, Python, HTML, CSS"/>
-
-<img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logoColor=white" alt="SQL"/>
-
-<br/>
-
-TypeScript · JavaScript · Python · SQL · HTML · CSS
-
-</td>
-</tr>
-
-<tr>
-
-<td valign="middle">
-
-<b>Frontend</b>
-
-</td>
-
-<td valign="middle">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,sass,bootstrap&theme=dark" alt="React.js, Next.js, Tailwind CSS, SCSS, Bootstrap"/>
-
-<br/>
-
-React.js · Next.js · Tailwind CSS · SCSS · Bootstrap
-
-</td>
-</tr>
-
-<tr>
-
-<td valign="middle">
-
-<b>Backend &amp; APIs</b>
-
-</td>
-
-<td valign="middle">
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,php&theme=dark" alt="Node.js, Express.js, FastAPI, PHP"/>
-
-<img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge" alt="REST APIs"/>
-
-<br/>
-
-Node.js · Express.js · FastAPI · REST APIs · PHP
-
-</td>
-</tr>
-
-<tr>
-
-<td valign="middle">
-
-<b>3D &amp; Animation</b>
-
-</td>
-
-<td valign="middle">
-
-<img src="https://skillicons.dev/icons?i=threejs&theme=dark" alt="Three.js"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/WebGL-0D1117?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL"/>
-
-<img src="https://img.shields.io/badge/GLSL-0D1117?style=for-the-badge" alt="GLSL"/>
-
-<img src="https://img.shields.io/badge/GSAP-0D1117?style=for-the-badge&logo=greensock&logoColor=88CE02" alt="GSAP"/>
-
-<img src="https://img.shields.io/badge/Motion-0D1117?style=for-the-badge" alt="Motion"/>
-
-<br/>
-
-Three.js · WebGL · GLSL · GSAP · Motion
-
-</td>
-</tr>
-
-<tr>
-
-<td valign="middle">
-
-<b>Databases</b>
-
-</td>
-
-<td valign="middle">
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="PostgreSQL, MongoDB"/>
-
-<br/>
-
-SQL · PostgreSQL · MongoDB
-
-</td>
-</tr>
-
-<tr>
-
-<td valign="middle">
-
-<b>Tools &amp; Platforms</b>
-
-</td>
-
-<td valign="middle">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,firebase,supabase,vercel&theme=dark" alt="Git, GitHub, VS Code, Firebase, Supabase, Vercel"/>
-
-<br/>
-
-Git · GitHub · VS Code · Firebase · Supabase · Vercel
-
-</td>
-</tr>
-
-<tr>
-
-<td valign="middle">
-
-<b>Spoken Languages</b>
-
-</td>
-
-<td valign="middle">
-
-<img src="https://img.shields.io/badge/English-Fluent-0369A1?style=flat-square" alt="English fluent"/>
-
-<img src="https://img.shields.io/badge/Hindi-Native-0369A1?style=flat-square" alt="Hindi native"/>
-
-</td>
-</tr>
-</table>
-
-<!-- ================================================== -->
-<!-- HACKATHONS AND ACHIEVEMENTS -->
-<!-- ================================================== -->
-
-## 07 — Hackathons & Achievements
-
-| Hackathon | Contribution |
-| :--- | :--- |
-| **Smart India Hackathon ×2** | Problem definition, user research, solution design and pitching. |
-| **SIH26107 — BIS-Saathi** | RAG-based assistant for BIS standards and certificate verification. |
-| **IIT Dhanbad Hackathon** | Participated in both Web and Android development tracks. |
-| **Vibe India Hackathon** | Worked on real-world problem statements under time constraints. |
-| **7+ Hackathons Overall** | Building and pitching functional solutions under deadlines. |
-
-### My Development Approach
+## My Product Development Approach
 
 ```mermaid
 flowchart LR
+    A["Discover"] --> B["Define"]
+    B --> C["Prioritize"]
+    C --> D["Build"]
+    D --> E["Validate"]
+    E --> F["Iterate"]
+    F -. Feedback .-> A
 
-    A["Understand"] --> B["Research"]
-    B --> C["Design"]
-    C --> D["Develop"]
-    D --> E["Test"]
-    E --> F["Deploy"]
-    F --> G["Improve"]
+    classDef emerald fill:#064e3b,stroke:#34d399,color:#ffffff,stroke-width:2px;
+    class A,B,C,D,E,F emerald;
 
-    G -.-> A
-
-    classDef step fill:#0C4A6E,stroke:#38BDF8,color:#ffffff
-    class A,B,C,D,E,F,G step
+    linkStyle default stroke:#10b981,stroke-width:2px;
 ```
 
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:38BDF8,100:020617&height=3" alt=""/>
-
-<!-- ================================================== -->
-<!-- GITHUB ANALYTICS -->
-<!-- ================================================== -->
-
-## 08 — GitHub Analytics
-
 <div align="center">
 
-<!-- GITHUB STATISTICS -->
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-five-sigma-99.vercel.app/api?username=ARSHIL20&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&icon_color=22D3EE"/>
-<img height="170" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=ARSHIL20&show_icons=true&hide_border=true&theme=default&title_color=0369A1&icon_color=0284C7" alt="GitHub statistics"/>
-</picture>
-
-<!-- TOP LANGUAGES -->
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=ARSHIL20&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&langs_count=8"/>
-<img height="170" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=ARSHIL20&layout=compact&hide_border=true&theme=default&title_color=0369A1&langs_count=8" alt="Top repository languages"/>
-</picture>
-
-<br/><br/>
-
-<!-- CONTRIBUTION STREAK -->
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ARSHIL20&theme=transparent&hide_border=true&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&currStreakNum=E2E8F0&sideNums=E2E8F0&sideLabels=CBD5E1&dates=94A3B8"/>
-<img src="https://streak-stats.demolab.com/?user=ARSHIL20&theme=default&hide_border=true&ring=0284C7&fire=0369A1&currStreakLabel=0369A1" alt="GitHub contribution streak"/>
-</picture>
-
-<br/><br/>
-
-<!-- CONTRIBUTION GRAPH -->
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ARSHIL20&bg_color=0D1117&color=38BDF8&line=22D3EE&point=E0F2FE&area=true&area_color=075985&hide_border=true"/>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ARSHIL20&bg_color=FFFFFF&color=075985&line=0284C7&point=0369A1&area=true&area_color=BAE6FD&hide_border=true" alt="GitHub contribution graph"/>
-</picture>
+**User Needs → Product Strategy → Technical Execution → Continuous Improvement**
 
 </div>
 
-<!-- ================================================== -->
-<!-- EDUCATION AND EXPERIENCE -->
-<!-- ================================================== -->
+---
 
-## 09 — Education & Experience
+<!-- ═══════════════════ EXPERIENCE ═══════════════════ -->
 
-### Education
+## Experience
 
-<img align="right" width="80" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" alt="Education"/>
+### Soft Skills Mentorship Intern
 
-**Bachelor of Computer Applications (BCA)**
+**United Institute of Management, Prayagraj**
 
-United Institute of Management, Prayagraj
+- Coordinated student engagement and mentorship activities.
+- Identified student engagement needs through feedback and communication.
+- Supported session organization, coordination, and progress tracking.
+- Developed practical communication, teamwork, and organizational skills.
 
-`Third Year` · `Expected Graduation: 2027` · `77.7%`
+---
 
-<details>
-<summary><b>Previous Education</b></summary>
+<!-- ═══════════════════ ACHIEVEMENTS ═══════════════════ -->
 
-<br/>
+## Hackathons & Achievements
 
-- **Class XII:** YMCA Centenary School, Prayagraj — 2023
-- **Class X:** Jamuna Christian Junior High School, Prayagraj — 2021
+- Participated in **7+ hackathons**, including IIT Dhanbad and Hackbriven.
+- Competed in **two Smart India Hackathons**.
+- Contributed to problem research, user requirements, and solution design.
+- Collaborated on rapid prototyping, technical development, and solution pitching.
 
-</details>
+---
 
-### Professional Experience
+<!-- ═══════════════════ CERTIFICATIONS ═══════════════════ -->
 
-**Soft Skills Mentorship Intern**
-
-United Institute of Management, Prayagraj
-
-- Coordinated students in a mentorship programme.
-- Identified engagement needs and improved activities using structured feedback loops.
-- Supported student communication, session organisation and progress tracking.
-
-<!-- ================================================== -->
-<!-- CERTIFICATIONS -->
-<!-- ================================================== -->
-
-## 10 — Certifications
-
-<details>
-<summary><b>Explore All Certifications — 9+</b></summary>
-
-<br/>
-
-| Certification | Institution |
-| :--- | :--- |
-| Android App Development | IIIT |
-| Software Conceptual Design | NPTEL (IIT) |
-| Software Testing | NPTEL (IIT) |
-| Generative AI | United Institute of Management & Coursera |
-| Data Analysis | United Institute of Management |
-| Soft Skills Internship | United Institute of Management |
-| Full Stack Development | Udemy |
-| Master in AGI Systems | Udemy |
-| AI Journey: Beginner to Pro | Udemy |
-
-</details>
-
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:38BDF8,100:020617&height=3" alt=""/>
-
-<!-- ================================================== -->
-<!-- CONTACT -->
-<!-- ================================================== -->
-
-## 11 — Let's Connect
+## Certifications
 
 <div align="center">
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" width="65" alt="Collaboration"/>
+<img src="https://img.shields.io/badge/IBM-AI_Product_Manager_Professional_Certificate-065F46?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM AI Product Manager Professional Certificate"/>
 
-<h2>Great ideas deserve to be built.</h2>
-
-I'm interested in meaningful projects where creativity,
-technology, artificial intelligence and thoughtful engineering
-come together.
+</div>
 
 <br/>
 
-<b>Open to internships, collaborations and real-world product development.</b>
+<details>
+<summary><b>Product Management & Artificial Intelligence</b></summary>
+<br/>
+
+- IBM AI Product Manager Professional Certificate — IBM, Coursera
+- Generative AI and Prompt Engineering — UIM & Coursera
+- AI Journey: Beginner to Pro — Udemy
+- Master in AGI Systems — Udemy
+
+</details>
+
+<details>
+<summary><b>Technical Development</b></summary>
+<br/>
+
+- Android Application Development — IIIT Allahabad
+- Software Conceptual Design — NPTEL
+- Software Testing — NPTEL
+- Full Stack Development — Udemy
+
+</details>
+
+<details>
+<summary><b>Professional & Analytical Skills</b></summary>
+<br/>
+
+- Data Analytics using Excel, SQL and Python — UIM
+- Soft Skills Internship — UIM
+
+</details>
+
+---
+
+<!-- ═══════════════════ GITHUB ACTIVITY ═══════════════════ -->
+
+## GitHub Activity
+
+<div align="center">
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ARSHIL20&bg_color=071510&color=A7F3D0&line=10B981&point=ECFDF5&area=true&area_color=065F46&hide_border=true&radius=12" alt="GitHub contribution activity"/>
 
 <br/><br/>
 
-<a href="https://arshil-anwar-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Explore_My_Portfolio-0369A1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
+<img width="75%" src="https://streak-stats.demolab.com?user=ARSHIL20&theme=dark&hide_border=true&background=071510&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=A7F3D0&dates=A7F3D0&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
+
+</div>
+
+<details>
+<summary><b>View additional GitHub statistics</b></summary>
+
+<br/>
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ARSHIL20&show_icons=true&hide_border=true&bg_color=071510&title_color=34D399&text_color=D1FAE5&icon_color=10B981&rank_icon=github" alt="GitHub statistics"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARSHIL20&layout=compact&hide_border=true&bg_color=071510&title_color=34D399&text_color=D1FAE5" alt="Repository language statistics"/>
+
+</div>
+
+</details>
+
+---
+
+<!-- ═══════════════════ CONTACT ═══════════════════ -->
+
+## Let's Connect
+
+Seeking opportunities in **Product Management, AI Product Management, Technical Product Management, and Product Development**.
+
+Open to meaningful collaborations, innovative ideas, and continuous learning.
+
+<div align="center">
 
 <a href="https://www.linkedin.com/in/arshil-anwar-16baa3309/">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-064E3B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-
+<a href="https://arshil-anwar-portfolio.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-047857?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
 <a href="mailto:arshilanwar8799@gmail.com">
-<img src="https://img.shields.io/badge/Send_an_Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-065F46?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
 
-<!-- ANIMATED CLOSING MESSAGE -->
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3500&pause=1800&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=Imagine.+Design.+Develop.;Sketch.+Code.+Ship.+Repeat.;Keep+Exploring.+Keep+Building." alt="Closing animation"/>
-
-<br/>
-
-<!-- PROFILE VISITOR COUNTER -->
-
-<img src="https://komarev.com/ghpvc/?username=ARSHIL20&color=0369A1&style=flat-square&label=PROFILE+VIEWS" alt="Profile views"/>
-
-<br/><br/>
-
-<sub>Designed with creativity. Engineered with purpose. Built by Arshil Anwar.</sub>
-
-<!-- ANIMATED FOOTER -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:020617,30:0F172A,65:075985,100:0891B2&text=Keep%20Exploring.%20Keep%20Building.&fontSize=25&fontColor=F8FAFC&animation=fadeIn&fontAlignY=70" alt="Thank you for visiting"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1500&color=10B981&center=true&vCenter=true&width=650&lines=Curiosity.+Clarity.+Creation.;Discover.+Strategize.+Build.+Iterate." alt="Animated closing statement"/>
 
 </div>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:04130C,50:065F46,100:10B981&height=120&section=footer" alt="Emerald wave footer"/>
