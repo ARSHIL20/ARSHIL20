@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="195" viewBox="0 0 680 195" fill="none">
+  <defs>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="680" height="195" rx="12" fill="#020A06"/>
+  <rect x="1" y="1" width="678" height="193" rx="11" stroke="#064E3B" stroke-width="1.5"/>
+
+  <!-- Dividers -->
+  <line x1="226" y1="30" x2="226" y2="165" stroke="#064E3B" stroke-width="1.5"/>
+  <line x1="454" y1="30" x2="454" y2="165" stroke="#064E3B" stroke-width="1.5"/>
+
+  <!-- Total Contributions -->
+  <text x="113" y="78" fill="#FFFFFF" font-size="30" font-weight="800" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">76</text>
+  <text x="113" y="110" fill="#A7F3D0" font-size="14" font-weight="600" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Total Contributions</text>
+  <text x="113" y="135" fill="#A7F3D0" font-size="12" text-anchor="middle" opacity="0.8" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Dec 28 - Present</text>
+
+  <!-- Current Streak Ring -->
+  <circle cx="340" cy="76" r="40" stroke="#064E3B" stroke-width="5"/>
+  <circle cx="340" cy="76" r="40" stroke="#39FF88" stroke-width="5" stroke-dasharray="200 52" stroke-linecap="round" filter="url(#glow)">
+    <animateTransform attributeName="transform" type="rotate" from="0 340 76" to="360 340 76" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Fire Icon -->
+  <path d="M340 24 C343 29 346 32 346 36 C346 39.3 343.3 42 340 42 C336.7 42 334 39.3 334 36 C334 33.5 335.5 31.2 337 29.5 C337 31.5 338.5 32.5 339.5 32.5 C338.5 29.5 339 26.5 340 24 Z" fill="#34D399" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;0.65;1" dur="1.5s" repeatCount="indefinite"/>
+  </path>
+  <text x="340" y="86" fill="#FFFFFF" font-size="28" font-weight="800" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">1</text>
+  <text x="340" y="138" fill="#34D399" font-size="14" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Current Streak</text>
+  <text x="340" y="160" fill="#A7F3D0" font-size="12" text-anchor="middle" opacity="0.85" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Dec 27 - Dec 27</text>
+
+  <!-- Longest Streak -->
+  <text x="567" y="78" fill="#FFFFFF" font-size="30" font-weight="800" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">3</text>
+  <text x="567" y="110" fill="#A7F3D0" font-size="14" font-weight="600" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Longest Streak</text>
+  <text x="567" y="135" fill="#A7F3D0" font-size="12" text-anchor="middle" opacity="0.8" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Dec 21 - Dec 23</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="195" viewBox="0 0 450 195" fill="none">
+  <rect width="450" height="195" rx="12" fill="#020A06"/>
+  <rect x="1" y="1" width="448" height="193" rx="11" stroke="#064E3B" stroke-width="1.5"/>
+  <text x="24" y="34" fill="#39FF88" font-size="17" font-weight="700" font-family="system-ui, -apple-system, Segoe UI, sans-serif">ARSHIL20's GitHub Stats</text>
+  
+      <circle cx="28" cy="62" r="3.5" fill="#10B981"/>
+      <text x="42" y="66" fill="#D1FAE5" font-size="13.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Total Stars Earned:</text>
+      <text x="275" y="66" fill="#39FF88" font-size="13.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">1</text>
+      <circle cx="28" cy="88" r="3.5" fill="#10B981"/>
+      <text x="42" y="92" fill="#D1FAE5" font-size="13.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Total Commits (1Y):</text>
+      <text x="275" y="92" fill="#39FF88" font-size="13.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">68</text>
+      <circle cx="28" cy="114" r="3.5" fill="#10B981"/>
+      <text x="42" y="118" fill="#D1FAE5" font-size="13.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Total PRs:</text>
+      <text x="275" y="118" fill="#39FF88" font-size="13.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">0</text>
+      <circle cx="28" cy="140" r="3.5" fill="#10B981"/>
+      <text x="42" y="144" fill="#D1FAE5" font-size="13.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Total Issues:</text>
+      <text x="275" y="144" fill="#39FF88" font-size="13.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">0</text>
+      <circle cx="28" cy="166" r="3.5" fill="#10B981"/>
+      <text x="42" y="170" fill="#D1FAE5" font-size="13.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Contributed to:</text>
+      <text x="275" y="170" fill="#39FF88" font-size="13.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2</text>
+  <circle cx="385" cy="105" r="36" stroke="#064E3B" stroke-width="5"/>
+  <circle cx="385" cy="105" r="36" stroke="#39FF88" stroke-width="5" stroke-dasharray="170 60" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 385 105" to="360 385 105" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <text x="385" y="111" fill="#ECFDF5" font-size="16" font-weight="800" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">LIVE</text>
+</svg>

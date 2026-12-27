@@ -244,14 +244,11 @@ A personal finance management product focused on simplifying financial planning 
 
 <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+My+Product+Development+Approach" alt="My Product Development Approach"/>
 
-```mermaid
-flowchart LR
-    A(["Discover"]) ==> B(["Define"]) ==> C(["Prioritize"]) ==> D(["Build"]) ==> E(["Validate"]) ==> F(["Iterate"])
-    F -. Feedback .-> A
-    classDef neon fill:#020A06,stroke:#39FF88,color:#ECFDF5,stroke-width:3px;
-    class A,B,C,D,E,F neon;
-    linkStyle default stroke:#10B981,stroke-width:2px;
-```
+<div align="center">
+
+<a href="#-"><img width="98%" src="./assets/approach.svg" alt="My Product Development Approach"/></a>
+
+</div>
 
 <div align="center">
 
@@ -320,11 +317,11 @@ flowchart LR
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ARSHIL20&bg_color=020A06&color=A7F3D0&line=39FF88&point=ECFDF5&area=true&area_color=065F46&hide_border=true&radius=12" alt="Contribution activity"/>
+<a href="#-"><img width="98%" src="./assets/activity-graph.svg" alt="Contribution activity"/></a>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=ARSHIL20&theme=dark&hide_border=true&background=020A06&ring=39FF88&fire=34D399&currStreakLabel=34D399&sideLabels=A7F3D0&dates=A7F3D0&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Contribution streak"/>
+<a href="#-"><img width="75%" src="./assets/streak-stats.svg" alt="Contribution streak"/></a>
 
 </div>
 
@@ -334,8 +331,8 @@ flowchart LR
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ARSHIL20&show_icons=true&hide_border=true&bg_color=020A06&title_color=39FF88&text_color=D1FAE5&icon_color=10B981&rank_icon=github" alt="GitHub statistics"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARSHIL20&layout=compact&hide_border=true&bg_color=020A06&title_color=39FF88&text_color=D1FAE5" alt="Top languages"/>
+<a href="#-"><img width="48%" src="./assets/github-stats.svg" alt="GitHub statistics"/></a>
+<a href="#-"><img width="48%" src="./assets/top-langs.svg" alt="Top languages"/></a>
 
 </div>
 
