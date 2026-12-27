@@ -1,20 +1,26 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020A06,35:064E3B,70:047857,100:39FF88&height=240&section=header&text=ARSHIL%20ANWAR&fontSize=56&fontColor=ECFDF5&animation=twinkling&fontAlignY=35&desc=Product%20Thinking%20%2F%2F%20Technical%20Execution&descSize=19&descAlignY=56" alt="Arshil Anwar"/>
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=39FF88&center=true&vCenter=true&width=750&height=55&lines=Connecting+Strategy+with+Technology;From+User+Needs+to+Meaningful+Products;Exploring+AI-Powered+Solutions;Think+Strategically.+Build+Purposefully." alt="Animated text"/>
+<a href="#-"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020A06,35:064E3B,70:047857,100:39FF88&height=240&section=header&text=ARSHIL%20ANWAR&fontSize=56&fontColor=ECFDF5&animation=twinkling&fontAlignY=35&desc=Product%20Thinking%20%2F%2F%20Technical%20Execution&descSize=19&descAlignY=56" alt="Arshil Anwar"/></a>
+
+<a href="#-"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=39FF88&center=true&vCenter=true&width=750&height=50&lines=Connecting+Strategy+with+Technology;From+User+Needs+to+Meaningful+Products;Exploring+AI-Powered+Solutions;Think+Strategically.+Build+Purposefully." alt="Animated text"/></a>
+
+<br/>
 
 <a href="https://www.linkedin.com/in/arshil-anwar-16baa3309/"><img src="https://img.shields.io/badge/LinkedIn-064E3B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://arshil-anwar-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-047857?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="mailto:arshilanwar8799@gmail.com"><img src="https://img.shields.io/badge/Email-065F46?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=ARSHIL20&label=Profile%20Views&color=047857&style=flat-square" alt="Profile views"/>
+<a href="#-"><img src="https://komarev.com/ghpvc/?username=ARSHIL20&label=Profile%20Views&color=047857&style=flat-square" alt="Profile views"/></a>
 
 </div>
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+About+Me" alt="About Me"/>
+<br/>
+
+<a href="#-"><img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=48&lines=++%3E+About+Me" alt="About Me"/></a>
+
+<br/>
 
 I am a third-year **Bachelor of Computer Applications (BCA)** student at United Institute of Management (FUGS), Prayagraj, with hands-on experience in product discovery, user research, requirements analysis, and AI-enabled product development.
 
@@ -33,44 +39,58 @@ With a background in full-stack development, I enjoy translating user needs into
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/HACKATHONS-7%2B-39FF88?style=for-the-badge&labelColor=020A06" alt="HACKATHONS"/>
-<img src="https://img.shields.io/badge/FEATURED_PROJECTS-6-39FF88?style=for-the-badge&labelColor=020A06" alt="FEATURED PROJECTS"/>
-<img src="https://img.shields.io/badge/SIH_EDITIONS-2-39FF88?style=for-the-badge&labelColor=020A06" alt="SIH EDITIONS"/>
+<a href="#-"><img src="https://img.shields.io/badge/HACKATHONS-7%2B-39FF88?style=for-the-badge&labelColor=020A06" alt="HACKATHONS"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/FEATURED_PROJECTS-6-39FF88?style=for-the-badge&labelColor=020A06" alt="FEATURED PROJECTS"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/SIH_EDITIONS-2-39FF88?style=for-the-badge&labelColor=020A06" alt="SIH EDITIONS"/></a>
 
 </div>
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Core+Competencies" alt="Core Competencies"/>
+<br/>
+
+<div align="center"><a href="#-"><img width="100%" src="./assets/divider.svg" alt=""/></a></div>
+
+<br/>
+
+<a href="#-"><img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=48&lines=++%3E+Core+Competencies" alt="Core Competencies"/></a>
 
 ### ▸ Product Management
 
-![Product Discovery](https://img.shields.io/badge/Product_Discovery-064E3B?style=flat-square&labelColor=020A06)
-![User Research](https://img.shields.io/badge/User_Research-047857?style=flat-square&labelColor=020A06)
-![Market Analysis](https://img.shields.io/badge/Market_Analysis-064E3B?style=flat-square&labelColor=020A06)
-![Competitive Analysis](https://img.shields.io/badge/Competitive_Analysis-047857?style=flat-square&labelColor=020A06)
-![Product Roadmapping](https://img.shields.io/badge/Product_Roadmapping-064E3B?style=flat-square&labelColor=020A06)
-![Feature Prioritization](https://img.shields.io/badge/Feature_Prioritization-047857?style=flat-square&labelColor=020A06)
-![PRDs](https://img.shields.io/badge/PRDs-064E3B?style=flat-square&labelColor=020A06)
-![User Stories](https://img.shields.io/badge/User_Stories-047857?style=flat-square&labelColor=020A06)
-![MVP Development](https://img.shields.io/badge/MVP_Development-064E3B?style=flat-square&labelColor=020A06)
-![Agile](https://img.shields.io/badge/Agile-047857?style=flat-square&labelColor=020A06)
-![Scrum](https://img.shields.io/badge/Scrum-064E3B?style=flat-square&labelColor=020A06)
+<a href="#-"><img src="https://img.shields.io/badge/Product_Discovery-064E3B?style=flat-square&labelColor=020A06" alt="Product Discovery"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/User_Research-047857?style=flat-square&labelColor=020A06" alt="User Research"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/Market_Analysis-064E3B?style=flat-square&labelColor=020A06" alt="Market Analysis"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/Competitive_Analysis-047857?style=flat-square&labelColor=020A06" alt="Competitive Analysis"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/Product_Roadmapping-064E3B?style=flat-square&labelColor=020A06" alt="Product Roadmapping"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/Feature_Prioritization-047857?style=flat-square&labelColor=020A06" alt="Feature Prioritization"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/PRDs-064E3B?style=flat-square&labelColor=020A06" alt="PRDs"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/User_Stories-047857?style=flat-square&labelColor=020A06" alt="User Stories"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/MVP_Development-064E3B?style=flat-square&labelColor=020A06" alt="MVP Development"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/Agile-047857?style=flat-square&labelColor=020A06" alt="Agile"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/Scrum-064E3B?style=flat-square&labelColor=020A06" alt="Scrum"/></a>
 
 ### ▸ AI Product Management
 
-![AI Product Development](https://img.shields.io/badge/AI_Product_Development-064E3B?style=flat-square&labelColor=020A06)
-![Generative AI](https://img.shields.io/badge/Generative_AI-047857?style=flat-square&labelColor=020A06)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-064E3B?style=flat-square&labelColor=020A06)
-![Retrieval Augmented Generation](https://img.shields.io/badge/Retrieval_Augmented_Generation-047857?style=flat-square&labelColor=020A06)
+<a href="#-"><img src="https://img.shields.io/badge/AI_Product_Development-064E3B?style=flat-square&labelColor=020A06" alt="AI Product Development"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/Generative_AI-047857?style=flat-square&labelColor=020A06" alt="Generative AI"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/Prompt_Engineering-064E3B?style=flat-square&labelColor=020A06" alt="Prompt Engineering"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/Retrieval_Augmented_Generation-047857?style=flat-square&labelColor=020A06" alt="Retrieval Augmented Generation"/></a>
 
 ### ▸ Analytical Skills
 
-![Product Metrics](https://img.shields.io/badge/Product_Metrics-064E3B?style=flat-square&labelColor=020A06)
-![KPIs](https://img.shields.io/badge/KPIs-047857?style=flat-square&labelColor=020A06)
-![A/B Testing](https://img.shields.io/badge/A%2FB_Testing-064E3B?style=flat-square&labelColor=020A06)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-047857?style=flat-square&labelColor=020A06)
-![SQL](https://img.shields.io/badge/SQL-064E3B?style=flat-square&labelColor=020A06)
+<a href="#-"><img src="https://img.shields.io/badge/Product_Metrics-064E3B?style=flat-square&labelColor=020A06" alt="Product Metrics"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/KPIs-047857?style=flat-square&labelColor=020A06" alt="KPIs"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/A%2FB_Testing-064E3B?style=flat-square&labelColor=020A06" alt="A/B Testing"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/Microsoft_Excel-047857?style=flat-square&labelColor=020A06" alt="Microsoft Excel"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/SQL-064E3B?style=flat-square&labelColor=020A06" alt="SQL"/></a>
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Technical+Stack" alt="Technical Stack"/>
+<br/>
+
+<div align="center"><a href="#-"><img width="100%" src="./assets/divider.svg" alt=""/></a></div>
+
+<br/>
+
+<a href="#-"><img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=48&lines=++%3E+Technical+Stack" alt="Technical Stack"/></a>
+
+<br/>
 
 <table>
 <tr>
@@ -78,7 +98,7 @@ With a background in full-stack development, I enjoy translating user needs into
 
 ### ▸ Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="HTML · CSS · JavaScript · TypeScript · React.js"/>
+<a href="#-"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="HTML · CSS · JavaScript · TypeScript · React.js"/></a>
 
 HTML · CSS · JavaScript · TypeScript · React.js
 
@@ -87,7 +107,7 @@ HTML · CSS · JavaScript · TypeScript · React.js
 
 ### ▸ Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js · Express.js · REST APIs"/>
+<a href="#-"><img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js · Express.js · REST APIs"/></a>
 
 Node.js · Express.js · REST APIs
 
@@ -98,7 +118,7 @@ Node.js · Express.js · REST APIs
 
 ### ▸ Databases
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="MongoDB · MySQL"/>
+<a href="#-"><img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="MongoDB · MySQL"/></a>
 
 MongoDB · MySQL
 
@@ -107,7 +127,7 @@ MongoDB · MySQL
 
 ### ▸ Development Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vercel,supabase&theme=dark" alt="Git · GitHub · Vercel · Supabase"/>
+<a href="#-"><img src="https://skillicons.dev/icons?i=git,github,vercel,supabase&theme=dark" alt="Git · GitHub · Vercel · Supabase"/></a>
 
 Git · GitHub · Vercel · Supabase
 
@@ -117,12 +137,20 @@ Git · GitHub · Vercel · Supabase
 
 ### ▸ Tools
 
-<img src="https://skillicons.dev/icons?i=figma,notion&theme=dark" alt="Figma and Notion"/>
+<a href="#-"><img src="https://skillicons.dev/icons?i=figma,notion&theme=dark" alt="Figma and Notion"/></a>
 
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-047857?style=flat-square&labelColor=020A06)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-064E3B?style=flat-square&labelColor=020A06)
+<a href="#-"><img src="https://img.shields.io/badge/Google_Sheets-047857?style=flat-square&labelColor=020A06" alt="Google Sheets"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/Microsoft_Excel-064E3B?style=flat-square&labelColor=020A06" alt="Microsoft Excel"/></a>
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Featured+Projects" alt="Featured Projects"/>
+<br/>
+
+<div align="center"><a href="#-"><img width="100%" src="./assets/divider.svg" alt=""/></a></div>
+
+<br/>
+
+<a href="#-"><img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=48&lines=++%3E+Featured+Projects" alt="Featured Projects"/></a>
+
+<br/>
 
 <table>
 <tr>
@@ -130,7 +158,7 @@ Git · GitHub · Vercel · Supabase
 
 ### ▸ Amicure Pharma
 
-![Healthcare Technology](https://img.shields.io/badge/Healthcare_Technology-047857?style=flat-square&labelColor=020A06)
+<a href="#-"><img src="https://img.shields.io/badge/Healthcare_Technology-047857?style=flat-square&labelColor=020A06" alt="Healthcare Technology"/></a>
 
 A healthcare and pharmacy marketplace designed to connect customers with verified pharmacies.
 
@@ -149,8 +177,8 @@ A healthcare and pharmacy marketplace designed to connect customers with verifie
 
 ### ▸ BIS-Saathi
 
-![AI Product](https://img.shields.io/badge/AI_Product-047857?style=flat-square&labelColor=020A06)
-![Smart India Hackathon](https://img.shields.io/badge/Smart_India_Hackathon-10B981?style=flat-square&labelColor=020A06)
+<a href="#-"><img src="https://img.shields.io/badge/AI_Product-047857?style=flat-square&labelColor=020A06" alt="AI Product"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/Smart_India_Hackathon-10B981?style=flat-square&labelColor=020A06" alt="Smart India Hackathon"/></a>
 
 A bilingual AI standards assistant developed for Smart India Hackathon, addressing the accessibility of **23,700+ Indian Standards**.
 
@@ -170,8 +198,8 @@ A bilingual AI standards assistant developed for Smart India Hackathon, addressi
 
 ### ▸ LLMShield
 
-![AI Governance](https://img.shields.io/badge/AI_Governance-047857?style=flat-square&labelColor=020A06)
-![AI Security](https://img.shields.io/badge/AI_Security-10B981?style=flat-square&labelColor=020A06)
+<a href="#-"><img src="https://img.shields.io/badge/AI_Governance-047857?style=flat-square&labelColor=020A06" alt="AI Governance"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/AI_Security-10B981?style=flat-square&labelColor=020A06" alt="AI Security"/></a>
 
 An AI agent governance MVP comparing baseline and governed agents to evaluate security and policy enforcement.
 
@@ -189,7 +217,7 @@ An AI agent governance MVP comparing baseline and governed agents to evaluate se
 
 ### ▸ CampusConnect
 
-![Android](https://img.shields.io/badge/Android-047857?style=flat-square&labelColor=020A06)
+<a href="#-"><img src="https://img.shields.io/badge/Android-047857?style=flat-square&labelColor=020A06" alt="Android"/></a>
 
 A privacy-first student collaboration platform designed to improve academic collaboration and campus engagement.
 
@@ -208,8 +236,8 @@ A privacy-first student collaboration platform designed to improve academic coll
 
 ### ▸ AccessPath
 
-![Accessibility](https://img.shields.io/badge/Accessibility-047857?style=flat-square&labelColor=020A06)
-![Android](https://img.shields.io/badge/Android-10B981?style=flat-square&labelColor=020A06)
+<a href="#-"><img src="https://img.shields.io/badge/Accessibility-047857?style=flat-square&labelColor=020A06" alt="Accessibility"/></a>
+<a href="#-"><img src="https://img.shields.io/badge/Android-10B981?style=flat-square&labelColor=020A06" alt="Android"/></a>
 
 An Android accessibility discovery application designed to help users make informed decisions about public places.
 
@@ -226,7 +254,7 @@ An Android accessibility discovery application designed to help users make infor
 
 ### ▸ EverGreen
 
-![FinTech](https://img.shields.io/badge/FinTech-047857?style=flat-square&labelColor=020A06)
+<a href="#-"><img src="https://img.shields.io/badge/FinTech-047857?style=flat-square&labelColor=020A06" alt="FinTech"/></a>
 
 A personal finance management product focused on simplifying financial planning and spending management.
 
@@ -242,21 +270,33 @@ A personal finance management product focused on simplifying financial planning 
 </tr>
 </table>
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+My+Product+Development+Approach" alt="My Product Development Approach"/>
+<br/>
+
+<div align="center"><a href="#-"><img width="100%" src="./assets/divider.svg" alt=""/></a></div>
+
+<br/>
+
+<a href="#-"><img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=48&lines=++%3E+My+Product+Development+Approach" alt="My Product Development Approach"/></a>
+
+<br/>
 
 <div align="center">
 
 <a href="#-"><img width="98%" src="./assets/approach.svg" alt="My Product Development Approach"/></a>
 
-</div>
-
-<div align="center">
+<br/><br/>
 
 **User Needs → Product Strategy → Technical Execution → Continuous Improvement**
 
 </div>
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Experience" alt="Experience"/>
+<br/>
+
+<div align="center"><a href="#-"><img width="100%" src="./assets/divider.svg" alt=""/></a></div>
+
+<br/>
+
+<a href="#-"><img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=48&lines=++%3E+Experience" alt="Experience"/></a>
 
 ### ▸ Soft Skills Mentorship Intern
 
@@ -267,20 +307,28 @@ A personal finance management product focused on simplifying financial planning 
 - Supported session organization, coordination, and progress tracking.
 - Developed practical communication, teamwork, and organizational skills.
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Hackathons+%26+Achievements" alt="Hackathons &amp; Achievements"/>
+<br/>
+
+<a href="#-"><img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=48&lines=++%3E+Hackathons+%26+Achievements" alt="Hackathons &amp; Achievements"/></a>
 
 - Participated in **7+ hackathons**, including IIT Dhanbad and Hackbriven.
 - Competed in **two Smart India Hackathons**.
 - Contributed to problem research, user requirements, and solution design.
 - Collaborated on rapid prototyping, technical development, and solution pitching.
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Certifications" alt="Certifications"/>
+<br/>
+
+<a href="#-"><img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=48&lines=++%3E+Certifications" alt="Certifications"/></a>
+
+<br/>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/IBM-AI_Product_Manager_Professional_Certificate-047857?style=for-the-badge&logo=ibm&logoColor=white&labelColor=020A06" alt="IBM AI Product Manager Professional Certificate"/>
+<a href="#-"><img src="https://img.shields.io/badge/IBM-AI_Product_Manager_Professional_Certificate-047857?style=for-the-badge&logo=ibm&logoColor=white&labelColor=020A06" alt="IBM AI Product Manager Professional Certificate"/></a>
 
 </div>
+
+<br/>
 
 <details>
 <summary><b>▸ Product Management & Artificial Intelligence</b></summary>
@@ -313,7 +361,15 @@ A personal finance management product focused on simplifying financial planning 
 
 </details>
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+GitHub+Activity" alt="GitHub Activity"/>
+<br/>
+
+<div align="center"><a href="#-"><img width="100%" src="./assets/divider.svg" alt=""/></a></div>
+
+<br/>
+
+<a href="#-"><img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=48&lines=++%3E+GitHub+Activity" alt="GitHub Activity"/></a>
+
+<br/>
 
 <div align="center">
 
@@ -324,6 +380,8 @@ A personal finance management product focused on simplifying financial planning 
 <a href="#-"><img width="75%" src="./assets/streak-stats.svg" alt="Contribution streak"/></a>
 
 </div>
+
+<br/>
 
 <details>
 <summary><b>▸ View additional GitHub statistics</b></summary>
@@ -338,7 +396,15 @@ A personal finance management product focused on simplifying financial planning 
 
 </details>
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=50&lines=++%3E+Let%27s+Connect" alt="Let's Connect"/>
+<br/>
+
+<div align="center"><a href="#-"><img width="100%" src="./assets/divider.svg" alt=""/></a></div>
+
+<br/>
+
+<a href="#-"><img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=2000&color=39FF88&background=020A06&vCenter=true&width=900&height=48&lines=++%3E+Let%27s+Connect" alt="Let's Connect"/></a>
+
+<br/>
 
 > [!TIP]
 > Seeking opportunities in **Product Management, AI Product Management, Technical Product Management, and Product Development**.
@@ -353,8 +419,8 @@ Open to meaningful collaborations, innovative ideas, and continuous learning.
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3500&pause=1000&color=39FF88&center=true&vCenter=true&width=650&height=45&lines=Curiosity.+Clarity.+Creation.;Discover.+Strategize.+Build.+Iterate." alt="Animated text"/>
+<a href="#-"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3500&pause=1000&color=39FF88&center=true&vCenter=true&width=650&height=45&lines=Curiosity.+Clarity.+Creation.;Discover.+Strategize.+Build.+Iterate." alt="Animated text"/></a>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020A06,35:064E3B,70:047857,100:39FF88&height=140&section=footer&text=END%20OF%20TRANSMISSION&fontSize=22&fontColor=ECFDF5&animation=blinking&fontAlignY=70" alt="End of transmission"/>
+<a href="#-"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020A06,35:064E3B,70:047857,100:39FF88&height=140&section=footer&text=END%20OF%20TRANSMISSION&fontSize=22&fontColor=ECFDF5&animation=blinking&fontAlignY=70" alt="End of transmission"/></a>
