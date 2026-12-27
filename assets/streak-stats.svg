@@ -16,7 +16,7 @@
   <line x1="454" y1="30" x2="454" y2="165" stroke="#064E3B" stroke-width="1.5"/>
 
   <!-- Total Contributions -->
-  <text x="113" y="78" fill="#FFFFFF" font-size="30" font-weight="800" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">76</text>
+  <text x="113" y="78" fill="#FFFFFF" font-size="30" font-weight="800" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">79</text>
   <text x="113" y="110" fill="#A7F3D0" font-size="14" font-weight="600" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Total Contributions</text>
   <text x="113" y="135" fill="#A7F3D0" font-size="12" text-anchor="middle" opacity="0.8" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Dec 28 - Present</text>
 

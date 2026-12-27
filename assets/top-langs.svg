@@ -3,18 +3,18 @@
   <rect x="1" y="1" width="448" height="193" rx="11" stroke="#064E3B" stroke-width="1.5"/>
   <text x="24" y="34" fill="#39FF88" font-size="17" font-weight="700" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Most Used Languages</text>
   <clipPath id="barClip"><rect x="24" y="54" width="402" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#barClip)"><rect x="24.0" y="54" width="167.6" height="10" fill="#A97BFF"/><rect x="191.6" y="54" width="142.5" height="10" fill="#f1e05a"/><rect x="334.1" y="54" width="80.8" height="10" fill="#3178c6"/><rect x="415.0" y="54" width="8.5" height="10" fill="#c6538c"/><rect x="423.4" y="54" width="2.0" height="10" fill="#663399"/><rect x="424.9" y="54" width="2.0" height="10" fill="#e34c26"/></g>
+  <g clip-path="url(#barClip)"><rect x="24.0" y="54" width="180.5" height="10" fill="#A97BFF"/><rect x="204.5" y="54" width="153.4" height="10" fill="#f1e05a"/><rect x="357.9" y="54" width="56.8" height="10" fill="#3178c6"/><rect x="414.7" y="54" width="9.1" height="10" fill="#c6538c"/><rect x="423.8" y="54" width="2.0" height="10" fill="#e34c26"/><rect x="425.1" y="54" width="2.0" height="10" fill="#663399"/></g>
   
       <circle cx="30" cy="90" r="5" fill="#A97BFF"/>
-      <text x="42" y="94" fill="#D1FAE5" font-size="13" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Kotlin <tspan fill="#A7F3D0" font-weight="400">41.7%</tspan></text>
+      <text x="42" y="94" fill="#D1FAE5" font-size="13" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Kotlin <tspan fill="#A7F3D0" font-weight="400">44.9%</tspan></text>
       <circle cx="235" cy="90" r="5" fill="#f1e05a"/>
-      <text x="247" y="94" fill="#D1FAE5" font-size="13" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">JavaScript <tspan fill="#A7F3D0" font-weight="400">35.4%</tspan></text>
+      <text x="247" y="94" fill="#D1FAE5" font-size="13" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">JavaScript <tspan fill="#A7F3D0" font-weight="400">38.1%</tspan></text>
       <circle cx="30" cy="122" r="5" fill="#3178c6"/>
-      <text x="42" y="126" fill="#D1FAE5" font-size="13" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">TypeScript <tspan fill="#A7F3D0" font-weight="400">20.1%</tspan></text>
+      <text x="42" y="126" fill="#D1FAE5" font-size="13" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">TypeScript <tspan fill="#A7F3D0" font-weight="400">14.1%</tspan></text>
       <circle cx="235" cy="122" r="5" fill="#c6538c"/>
-      <text x="247" y="126" fill="#D1FAE5" font-size="13" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">SCSS <tspan fill="#A7F3D0" font-weight="400">2.1%</tspan></text>
-      <circle cx="30" cy="154" r="5" fill="#663399"/>
-      <text x="42" y="158" fill="#D1FAE5" font-size="13" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">CSS <tspan fill="#A7F3D0" font-weight="400">0.4%</tspan></text>
-      <circle cx="235" cy="154" r="5" fill="#e34c26"/>
-      <text x="247" y="158" fill="#D1FAE5" font-size="13" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">HTML <tspan fill="#A7F3D0" font-weight="400">0.3%</tspan></text>
+      <text x="247" y="126" fill="#D1FAE5" font-size="13" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">SCSS <tspan fill="#A7F3D0" font-weight="400">2.3%</tspan></text>
+      <circle cx="30" cy="154" r="5" fill="#e34c26"/>
+      <text x="42" y="158" fill="#D1FAE5" font-size="13" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">HTML <tspan fill="#A7F3D0" font-weight="400">0.3%</tspan></text>
+      <circle cx="235" cy="154" r="5" fill="#663399"/>
+      <text x="247" y="158" fill="#D1FAE5" font-size="13" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">CSS <tspan fill="#A7F3D0" font-weight="400">0.2%</tspan></text>
 </svg>
