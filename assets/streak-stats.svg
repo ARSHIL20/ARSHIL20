@@ -29,9 +29,9 @@
   <path d="M340 24 C343 29 346 32 346 36 C346 39.3 343.3 42 340 42 C336.7 42 334 39.3 334 36 C334 33.5 335.5 31.2 337 29.5 C337 31.5 338.5 32.5 339.5 32.5 C338.5 29.5 339 26.5 340 24 Z" fill="#34D399" filter="url(#glow)">
     <animate attributeName="opacity" values="1;0.65;1" dur="1.5s" repeatCount="indefinite"/>
   </path>
-  <text x="340" y="86" fill="#FFFFFF" font-size="28" font-weight="800" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">2</text>
+  <text x="340" y="86" fill="#FFFFFF" font-size="28" font-weight="800" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">0</text>
   <text x="340" y="138" fill="#34D399" font-size="14" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Current Streak</text>
-  <text x="340" y="160" fill="#A7F3D0" font-size="12" text-anchor="middle" opacity="0.85" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Dec 27 - Dec 28</text>
+  <text x="340" y="160" fill="#A7F3D0" font-size="12" text-anchor="middle" opacity="0.85" font-family="system-ui, -apple-system, Segoe UI, sans-serif">No active streak</text>
 
   <!-- Longest Streak -->
   <text x="567" y="78" fill="#FFFFFF" font-size="30" font-weight="800" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">3</text>
